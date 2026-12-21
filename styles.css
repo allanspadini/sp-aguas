@@ -1237,3 +1237,486 @@ dialog[open] {
   font-size: 1.1rem;
   flex-shrink: 0;
 }
+
+
+/* ==========================================================================
+   UPGRADE v4.0 — Reta Final, Kit Grátis, Comparativo Responsivo, Tabs e Combo
+   ========================================================================== */
+
+/* ---------- Top Bar with Live Countdown ---------- */
+.top-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem 1.25rem;
+}
+
+.countdown-pill {
+  display: inline-block;
+  background: rgb(253 224 71 / 0.16);
+  color: #fde047 !important;
+  border: 1px solid rgb(253 224 71 / 0.45);
+  border-radius: 999px;
+  padding: 0.12rem 0.65rem;
+  margin-inline-start: 0.35rem;
+  font-size: 0.82rem;
+}
+
+.top-bar-cta {
+  display: inline-flex;
+  align-items: center;
+  background: var(--green);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  transition: background-color 0.15s ease;
+}
+
+.top-bar-cta:hover {
+  background: var(--green-dark);
+}
+
+/* ---------- Free Kit Lead Magnet Banner ---------- */
+.free-kit-box {
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdfa 100%);
+  border: 2px solid rgb(0 153 80 / 0.35);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.35rem, 3.2vw, 2.2rem);
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+
+@media (min-width: 860px) {
+  .free-kit-box {
+    grid-template-columns: 1.55fr 0.75fr;
+  }
+}
+
+.free-kit-badge {
+  display: inline-block;
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.65rem;
+}
+
+.free-kit-box h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+  line-height: 1.2;
+  color: var(--navy);
+  margin: 0 0 0.55rem;
+}
+
+.free-kit-box p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+}
+
+.free-kit-cta {
+  text-align: center;
+}
+
+.free-kit-note {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+/* ---------- Responsive Comparison Table (Modern Web Guidance) ---------- */
+.table-wrapper.compare-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.93rem;
+  --label-2: "Estudar Sozinho / Cursinho Genérico";
+  --label-3: "SP-ÁGUAS Prep — Edição Premium v4.0";
+}
+
+.compare-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+.compare-table thead th {
+  background: var(--navy);
+  color: #ffffff;
+  text-align: left;
+  padding: 1rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.compare-table thead th.col-highlight {
+  background: #0b4f4a;
+  color: #fef08a;
+}
+
+.compare-table tbody th,
+.compare-table tbody td {
+  padding: 0.95rem 1.1rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  text-align: left;
+}
+
+.compare-table tbody th {
+  background: var(--bg-paper);
+  color: var(--navy);
+  font-weight: 700;
+  width: 24%;
+}
+
+.compare-table tbody td {
+  color: var(--ink-muted);
+  width: 36%;
+}
+
+.compare-table tbody td.col-highlight {
+  background: #f0fdf4;
+  color: var(--ink);
+  width: 40%;
+}
+
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+@container (width < 640px) {
+  .compare-table,
+  .compare-table thead,
+  .compare-table tbody,
+  .compare-table tr,
+  .compare-table th,
+  .compare-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .compare-table thead {
+    display: none;
+  }
+
+  .compare-table tbody tr {
+    border-bottom: 2px solid var(--border);
+    padding-block-end: 0.5rem;
+  }
+
+  .compare-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: var(--navy);
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+  }
+
+  .compare-table tbody td {
+    padding: 0.7rem 1rem;
+    border-bottom: none;
+  }
+
+  .compare-table tbody td:nth-child(2)::before {
+    content: var(--label-2) ": ";
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #b91c1c;
+    margin-bottom: 0.2rem;
+  }
+
+  .compare-table tbody td:nth-child(3)::before {
+    content: var(--label-3) ": ";
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--green-dark);
+    margin-bottom: 0.2rem;
+  }
+}
+
+/* ---------- Accessible Scrollable Tabs (Modern Web Guidance) ---------- */
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.tablist-scroller {
+  overflow-x: auto;
+  scrollbar-width: none;
+  --fade-size: 2.5rem;
+  --fade-dir: right;
+  --fade-start-pos: 0;
+  --fade-end-pos: 100%;
+  scroll-padding-inline: var(--fade-size);
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+  animation: tab-fade-start linear both, tab-fade-end linear both;
+  animation-timeline: scroll(self inline);
+  animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+  transition: --fade-start 0.2s, --fade-end 0.2s;
+}
+
+.tablist-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.tablist-scroller.more-start {
+  --fade-start: var(--fade-size);
+}
+
+.tablist-scroller.more-end {
+  --fade-end: var(--fade-size);
+}
+
+@keyframes tab-fade-start {
+  to {
+    --fade-start: var(--fade-size);
+  }
+}
+
+@keyframes tab-fade-end {
+  from {
+    --fade-end: var(--fade-size);
+  }
+}
+
+.samples-tabs [role="tablist"] {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.35rem;
+  width: max-content;
+  min-width: 100%;
+  justify-content: center;
+}
+
+.samples-tabs [role="tab"] {
+  flex: none;
+  position: relative;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  padding: 0.8rem 1.1rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.samples-tabs [role="tab"]:hover {
+  color: var(--navy);
+}
+
+.samples-tabs [role="tab"][aria-selected="true"] {
+  color: var(--navy);
+}
+
+.samples-tabs [role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--teal);
+}
+
+.tabpanels-stack {
+  display: grid;
+}
+
+.tabpanels-stack > [role="tabpanel"] {
+  grid-area: 1 / 1;
+}
+
+.tabpanel-inner {
+  padding-top: 0.25rem;
+}
+
+/* ---------- Branded Combo Emphasis Selector (Modern Web Guidance) ---------- */
+.combo-picker-wrap {
+  margin-top: 1.15rem;
+  background: rgb(255 255 255 / 0.1);
+  border: 1px solid rgb(255 255 255 / 0.22);
+  border-radius: 14px;
+  padding: 0.95rem 1.1rem;
+}
+
+.combo-picker-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fde047;
+  margin-bottom: 0.5rem;
+}
+
+.combo-select,
+.combo-select::picker(select) {
+  appearance: base-select;
+}
+
+.combo-select {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  background: #ffffff;
+  border: 2px solid #7dd3fc;
+  border-radius: 10px;
+  padding: 0.72rem 0.95rem;
+  cursor: pointer;
+}
+
+.combo-select::picker(select) {
+  background: #ffffff;
+  border: 2px solid var(--teal);
+  border-radius: 12px;
+  padding: 0.35rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.combo-select option {
+  padding: 0.55rem 0.7rem;
+  border-radius: 8px;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.combo-select option:hover {
+  background: var(--teal-light);
+}
+
+.combo-summary-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1rem;
+  margin-top: 0.7rem;
+  font-size: 0.84rem;
+  color: #e0f2fe;
+}
+
+.combo-summary-meta strong {
+  color: #ffffff;
+}
+
+.combo-guarantee-mini {
+  margin-top: 0.6rem;
+  font-size: 0.78rem;
+  color: #bae6fd;
+  font-weight: 600;
+}
+
+/* ---------- Dual-Button Product Card Footer ---------- */
+.product-actions-stack {
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+.product-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.product-single-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  background: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.45rem 0.65rem;
+}
+
+.single-price-label {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.single-price-label strong {
+  color: var(--navy);
+  font-size: 0.92rem;
+}
+
+/* ---------- Floating Quick Help Button ---------- */
+.floating-help {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--navy);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.7rem 1.05rem;
+  border-radius: 999px;
+  border: 2px solid rgb(125 211 252 / 0.45);
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.floating-help:hover {
+  background: var(--navy-deep);
+  transform: translateY(-2px);
+}
+
+/* ---------- Link-in-Bio Free Kit Highlight ---------- */
+.bio-link.featured-free {
+  background: linear-gradient(135deg, #009950, #0f766e);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.bio-link.featured-free small {
+  color: #dcfce7;
+}

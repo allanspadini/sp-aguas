@@ -1,15 +1,23 @@
-# Como colocar os links da Kiwify na Página de Vendas (SP-ÁGUAS)
+# Como colocar os links da Kiwify na Página de Vendas (SP-ÁGUAS v4.0)
 
-Toda a configuração de preços e links da Kiwify fica em **um único arquivo**: [`config.js`](config.js).
+Toda a configuração de preços, links da Kiwify e WhatsApp de suporte fica em **um único arquivo**: [`config.js`](config.js).
+
+## Arquitetura do Combo (2 opções compatíveis)
+
+O site já vem pronto com **Seletor de Ênfase no Banner do Combo** e **2 botões em cada card específico** (`Levar no Combo c/ Vol. 00 — R$ 89,90` e `Só esta ênfase — R$ 67,00`). Você pode configurar na Kiwify de duas formas:
+
+### Opção A (Recomendada — Máxima Conversão): 8 Combos cadastrados na Kiwify
+1. Cadastre os 9 produtos avulsos (`Vol. 00` a `Vol. 08`) e cole cada checkout em `kiwifyUrl`.
+2. Cadastre os 8 combos (`Combo Vol. 00 + Vol. 01`, ..., `Combo Vol. 00 + Vol. 08` por R$ 89,90) e cole cada checkout em `comboKiwifyUrl` dentro do respectivo volume (`01` a `08`) em `site/config.js`.
+3. Dica extra na Kiwify: nos produtos avulsos (`Vol. 01` a `Vol. 08`, R$ 67,00), ative o **Order Bump do Vol. 00 por +R$ 22,90** direto no checkout!
+
+### Opção B (Mais rápida): 1 Link Geral de Combo / Order Bump
+Se preferir começar vendendo antes de criar os 8 combos separados, basta colar um link em `featuredCombo.kiwifyUrl` — sempre que `comboKiwifyUrl` estiver vazio, o botão do Combo usa automaticamente `featuredCombo.kiwifyUrl` como fallback.
 
 ## Passo a passo (leva menos de 2 minutos)
 
-1. Abra o arquivo `site/config.js` (ou edite diretamente no GitHub em `https://github.com/allanspadini/sp-aguas/blob/main/config.js` clicando no ícone de lápis ✏️).
-2. Em cada produto (`featuredCombo` e `products` de `00` a `08`), cole o link de checkout da Kiwify dentro das aspas de `kiwifyUrl`:
-   ```js
-   kiwifyUrl: "https://pay.kiwify.com.br/SEU_CODIGO_AQUI"
-   ```
-3. Se quiser ajustar algum preço, edite os campos `oldPrice` e `price` no mesmo arquivo.
-4. Salve/faça commit na branch `main`. O **GitHub Pages** atualiza o site automaticamente em cerca de 1 minuto!
+1. Abra `site/config.js` (ou edite direto no GitHub clicando no ícone de lápis ✏️).
+2. Preencha `kiwifyUrl` e `comboKiwifyUrl` (e, opcionalmente, `whatsappSupport` para ativar o botão flutuante direto no WhatsApp — se ficar vazio, ele direciona para o Direct de `@luciana.bertolla`).
+3. Faça commit e push na branch `main`. O **GitHub Pages** atualiza automaticamente em cerca de 1 minuto!
 
-> **Comportamento inteligente:** enquanto `kiwifyUrl` estiver vazio (`""`), clicar no botão de compra abre um aviso elegante convidando o visitante a mandar `"AGUAS"` no Direct de `@luciana.bertolla`. Assim que você preencher o link da Kiwify, o botão passa a abrir o checkout diretamente.
+> **Comportamento inteligente:** enquanto um link estiver vazio (`""`), clicar no botão abre um modal convidando o candidato a mandar `"COMBO"` ou `"AGUAS"` no Direct de `@luciana.bertolla` já informando qual volume/combo ele escolheu.
