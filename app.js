@@ -174,7 +174,7 @@
         <button type="button" id="combo-checkout-btn" class="btn btn-primary btn-lg" data-checkout-id="${c.id}" style="width:100%">
           Quero meu Combo Completo →
         </button>
-        <div class="combo-guarantee-mini">✓ Entrega imediata (2 PDFs) • 7 dias de garantia</div>
+        <div class="combo-guarantee-mini">✓ Acesso imediato (2 PDFs + videoaulas bônus) • 7 dias de garantia</div>
       </div>
     `;
 

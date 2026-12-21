@@ -52,7 +52,8 @@ window.SP_AGUAS_CONFIG = {
         "Pensamento Analítico, Causa-Raiz (Ishikawa/Pareto/GUT), Data Literacy (% × p.p.) e Vieses",
         "Domínio Hídrico (CF/88), Leis 9.433/97 e 7.663/91 (22 UGRHIs/FEHIDRO), LC 1.413/24 e Dec. 69.339/25",
         "Direito Administrativo (LIMPE), Ética, Compliance (3 Linhas), LAI (12.527/11) e LGPD (Art. 52, §3º)",
-        "Edital Verticalizado + Vade-Mécum Grifado + 45 Questões FGV (s/ spoiler, A–E) + 3 Discursivas"
+        "Edital Verticalizado + Vade-Mécum Grifado + 45 Questões FGV (s/ spoiler, A–E) + 3 Discursivas",
+        "🎬 Bônus: Videoaulas de Revisão na área de membros (já disponível: PNRH — Lei 9.433/97 em 100 s) + novas aulas até a prova"
       ],
       oldPrice: "R$ 59,90",
       price: "R$ 47,00",
